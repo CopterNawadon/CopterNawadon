@@ -1,11 +1,9 @@
-<h1 align="center">Hi 👋, I'm Nawadon Thosthaisong, but you can call me Copter</h1>
-<h3 align="center">A Thai highschooler that interested in coding and programming.</h3>
+<h1 align="center">Hi, I'm Nawadon Thosthaisong, but you can call me Copter</h1>
+<h3 align="center">A Thai university student studying in computer-engineering major.</h3>
 
-- 😶 i'm learning how to code
+- I'm learning how to code
 
 - 📫 How to reach me **copter1771@gmail.com**
-
-- 💡 Fun fact **I can draw.....**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
